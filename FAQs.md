@@ -1,5 +1,14 @@
 ## What is the limitation of ProTrek?
-aaaa
+ProTrek gives reasonable predictions in most cases for a broad range of natural proteins, but it may fail in:
+- **De novo proteins**
+
+ProTrek's pre-training data derived from the [UniProt website](https://www.uniprot.org/), which contains most natural proteins. Therefore the knowledge that ProTrek has learnt from the natural proteins may not be applicable to the short human-crafted de novo proteins.
+
+- **Fine-grained text descriptions**
+
+ProTrek can give accurate predictions of proteins' functions but may lose accuracy in fine-grained areas. For instance, it can predict a 
+
+asdasd
 
 ## Why does the ProTrek server run slower than described in the paper?
 Currently, our service is deployed on rented servers, with retrieval performance constrained by hardware limitations (e.g., memory size and the number of CPU cores) as well as network communication delays. We are actively working to enhance our service for improved performance and user experience.
