@@ -33,6 +33,6 @@ Also see [here](https://github.com/westlake-repl/ProTrek/wiki/How-to-judge-wheth
 
 Yes,  ProTrek has been experimentally validated with uracil-DNA glycosylase (UDG) (see [here](https://x.com/duguyuan/status/1892419416924836164)) and another undisclosed protein (details will be provided in the final version).
 
-
+As an AI tool, ProTrek has made some important progress, though limitations remain. We hope it can help biologists generate valuable scientific hypotheses and accelerate research progress.
 
 We welcome your ProTrek feedback - successes, limitations, or suggestions for improvement. Please contact us at [sujin@westlake.edu.cn](mailto:sujin@westlake.edu.cn) or [yuanfajie@westlake.edu.cn](mailto:yuanfajie@westlake.edu.cn) to help guide future development and inform other researchers.
