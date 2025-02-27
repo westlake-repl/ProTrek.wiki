@@ -14,7 +14,7 @@ For such predictions, we recommend researchers to use [ColabProTrek](https://col
 
 **##Q2: Why does the online ProTrek server run slower than described in the paper?**
 
-At present, our service operates on 4 rented servers that also manage other jobs. Consequently, our retrieval performance is constrained by hardware limitations—such as available memory, the number of CPU cores, and network latency. In good network conditions, ProTrek can search the Uniref50 database (50 million proteins) in less than 5 seconds. We are now trying to get some university funding to buy or lease more advanced servers.
+At present, our service operates on 4 rented servers that also manage many other jobs. Consequently, our retrieval performance is constrained by hardware limitations—such as available memory, the number of CPU cores, and network latency. In good network conditions, ProTrek can search the Uniref50 database (50 million proteins) in less than 5 seconds. We are now trying to get some university funding to buy or lease more advanced servers.
 
 
 **##Q3: Are protein sequences in the databases accurate?**
