@@ -1,4 +1,4 @@
-##Q1: What is the limitation of ProTrek?
+**##Q1: What is the limitation of ProTrek?**
 As an AI model, ProTrek has its limitations:
 - **Predictions of de novo designed proteins**
 
@@ -11,16 +11,16 @@ While ProTrek can identifie core protein functional categories, it shows limitat
 For such predictions, we recommend researchers to use [ColabProTrek](https://colab.research.google.com/github/westlake-repl/SaprotHub/blob/main/colab/ColabProTrek.ipynb) to fine-tune on a specific mutation dataset.
 
 
-##Q2: Why does the ProTrek server run slower than described in the paper?
+**##Q2: Why does the ProTrek server run slower than described in the paper?**
 
 At present, our service operates on 4 rented servers that also manage other jobs. Consequently, our retrieval performance is constrained by hardware limitations—such as available memory, the number of CPU cores, and network latency. We are trying to get some university funding to buy or lease more advanced servers.
 
 
-##Q3: Are protein sequences in the databases accurate?
+**##Q3: Are protein sequences in the databases accurate?**
 
 All protein sequences are from [official databases](https://github.com/westlake-repl/ProTrek/wiki/Database-introduction), and the accuracy of proteins depends on the quality of these original databases. ProTrek is designed to efficiently search and retrieve proteins based on available data; however, we recommend further validation before experimental use.
 
-##Q4: What do the different ProTrek matching scores mean and how should they be interpreted?
+**##Q4: What do the different ProTrek matching scores mean and how should they be interpreted?**
 
 The ProTrek matching score represents the proximity of two objects in the embedding space. The protein-text score measures semantic relevance between a protein and its functional description, with scores >15 often indicating high relevance and <10 suggesting low relevance. The seq2seq score reflects the distance between two proteins based on structural and functional alignment - even proteins with dissimilar sequences or structures may score highly if they share highly similar functions. In our experience,  a seq2seq scores > 20 often indicate strong relevance, while < 10 usually indicates low relevance. However, these thresholds are not absolute and depend on the specific case.
 Also see [here](https://github.com/westlake-repl/ProTrek/wiki/How-to-judge-whether-the-similarity-score-is-high-or-low%3F) - provides a way to see how this score ranks in the database to judge whether it is good or not.
