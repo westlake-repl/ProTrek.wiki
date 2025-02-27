@@ -1,15 +1,16 @@
 ## What is the limitation of ProTrek?
-ProTrek provides reliable predictions in most cases across a broad range of natural proteins, but it may face limitations in the following areas:
+As an AI model, ProTrek has its limitations:
 - **De novo proteins**
 
-ProTrek’s pre-training data is derived from the [UniProt website](https://www.uniprot.org/), which primarily includes natural proteins. As a result, the knowledge ProTrek has gained from these natural proteins may not be directly applicable to short, human-designed de novo proteins.
+ProTrek's training data is sourced exclusively from the UniProt database,  which primarily includes natural proteins. Consequently, ProTrek may exhibit limitations when analyzing de novo designed proteins, particularly small artificial constructs lacking established topological features that diverge significantly from evolutionary patterns found in natural protein sequences.
 
-- **Fine-grained text descriptions**
+- **Mutation level prediction**
 
-While ProTrek can accurately predict the general functions of proteins, it may lose precision in more detailed aspects. For example, it can successfully identify a fluorescent protein but may fail to specify the exact color it reflects. This is likely due to ProTrek’s focus on the overall function of the protein, which may cause it to overlook finer details in text descriptions.”
+While ProTrek effectively identifies core protein functional categories, it shows limitations when predicting quantitative properties determined by specific amino acid configurations. For example, though it correctly recognizes fluorescent proteins, it often fails to accurately predict their emission wavelengths.  This stems from the model's design focus on capturing global functional patterns rather than the  subtle sequence variations that govern fine biophysical parameters. This is similar to AlphaFold2/3,  which, despite their remarkable structural prediction capabilities, also encounter difficulties in predicting how subtle sequence alterations influence structural changes.
 
 ## Why does the ProTrek server run slower than described in the paper?
-Currently, our service is deployed on rented servers, with retrieval performance constrained by hardware limitations (e.g., memory size and the number of CPU cores) as well as network communication delays. We are actively working to enhance our service for improved performance and user experience.
+At present, our service operates on 4 rented servers that also manage other jobs. Consequently, our retrieval performance is constrained by hardware limitations—such as available memory, the number of CPU cores, and network latency. If the paper is accepted, we plan to secure dedicated university funding to acquire or lease more advanced servers.
+
 
 ## Are protein sequences in the databases accurate?
-All protein sequences are sourced from [official databases](https://github.com/westlake-repl/ProTrek/wiki/Database-introduction), and the accuracy of the proteins is dependent on the quality of these original databases. ProTrek is designed to efficiently search and retrieve proteins based on the available data; however, we recommend further validation prior to experimental use.
+All protein sequences are from [official databases](https://github.com/westlake-repl/ProTrek/wiki/Database-introduction), and the accuracy of proteins depends on the quality of these original databases. ProTrek is designed to efficiently search and retrieve proteins based on available data; however, we recommend further validation before experimental use.
