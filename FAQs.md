@@ -13,10 +13,12 @@ For such predictions, we recommend researchers to use [ColabProTrek](https://col
 We genuinely appreciate any feedback regarding ProTrek's limitations or weaknesses. We will document them here to guide future improvements and inform researchers. Please contact us with your insights at [sujin@westlake.edu.cn](mailto:sujin@westlake.edu.cn) or [yuanfajie@westlake.edu.cn](mailto:yuanfajie@westlake.edu.cn).
 
 ##Q: Why does the ProTrek server run slower than described in the paper?
+
 At present, our service operates on 4 rented servers that also manage other jobs. Consequently, our retrieval performance is constrained by hardware limitations—such as available memory, the number of CPU cores, and network latency. We are trying to get some university funding to buy or lease more advanced servers.
 
 
 ##Q: Are protein sequences in the databases accurate?
+
 All protein sequences are from [official databases](https://github.com/westlake-repl/ProTrek/wiki/Database-introduction), and the accuracy of proteins depends on the quality of these original databases. ProTrek is designed to efficiently search and retrieve proteins based on available data; however, we recommend further validation before experimental use.
 
 ##Q: What do the different ProTrek matching scores mean and how should they be interpreted?
