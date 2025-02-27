@@ -11,7 +11,7 @@ While ProTrek effectively identifies core protein functional categories, it show
 For such predictions, we recommend researchers to use [ColabProTrek](https://colab.research.google.com/github/westlake-repl/SaprotHub/blob/main/colab/ColabProTrek.ipynb) to fine-tune on a specific mutation dataset.
 
 ## Why does the ProTrek server run slower than described in the paper?
-At present, our service operates on 4 rented servers that also manage other jobs. Consequently, our retrieval performance is constrained by hardware limitations—such as available memory, the number of CPU cores, and network latency. If the paper is accepted, we plan to secure dedicated university funding to acquire or lease more advanced servers.
+At present, our service operates on 4 rented servers that also manage other jobs. Consequently, our retrieval performance is constrained by hardware limitations—such as available memory, the number of CPU cores, and network latency. We are trying to get some university funding to buy or lease more advanced servers.
 
 
 ## Are protein sequences in the databases accurate?
