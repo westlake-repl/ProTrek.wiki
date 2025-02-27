@@ -6,7 +6,7 @@ The training data for ProTrek comes entirely from the UniProt database, which co
 
 - **Predictions of subtle sequence changes at the mutation level**
 
-While ProTrek can identifie core protein functional categories, it shows limitations when predicting quantitative properties determined by specific amino acid configurations. For example, though it correctly recognizes fluorescent proteins, it often fails to accurately predict their emission wavelengths.  This stems from the model's design focus on capturing global functional patterns rather than the  subtle sequence variations that govern fine biophysical parameters. This is similar to AlphaFold2/3,  which, despite their remarkable structural prediction capabilities, also encounter difficulties in predicting how subtle sequence alterations influence structural changes.
+While ProTrek can identifie core protein functional categories, it shows limitations when predicting quantitative properties determined by specific amino acid configurations. For example, though it correctly recognizes fluorescent proteins, it often fails to accurately predict their emission wavelengths.  This is because the model lacks sufficient training data to capture the subtle sequence changes that control the fine biophysical parameters of specific mutant proteins. This is similar to AlphaFold2/3, which, despite their excellent structural prediction capabilities, also have difficulty predicting how subtle sequence changes affect structural changes.
 
 For such predictions, we recommend researchers to use [ColabProTrek](https://colab.research.google.com/github/westlake-repl/SaprotHub/blob/main/colab/ColabProTrek.ipynb) to fine-tune on a specific mutation dataset.
 
