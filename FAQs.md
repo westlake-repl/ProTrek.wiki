@@ -8,7 +8,7 @@ The training data for ProTrek comes entirely from the UniProt database, which co
 
 While ProTrek effectively identifies core protein functional categories, it shows limitations when predicting quantitative properties determined by specific amino acid configurations. For example, though it correctly recognizes fluorescent proteins, it often fails to accurately predict their emission wavelengths.  This stems from the model's design focus on capturing global functional patterns rather than the  subtle sequence variations that govern fine biophysical parameters. This is similar to AlphaFold2/3,  which, despite their remarkable structural prediction capabilities, also encounter difficulties in predicting how subtle sequence alterations influence structural changes.
 
-For such predictions, we recommend researchers to use [ColabProTrek](https://colab.research.google.com/drive/1On2xQU0d7351bIBgZpz2T0VUp2gZium0?usp=sharing) to fine-tune on a specific mutation dataset.
+For such predictions, we recommend researchers to use [ColabProTrek](https://colab.research.google.com/github/westlake-repl/SaprotHub/blob/main/colab/ColabProTrek.ipynb) to fine-tune on a specific mutation dataset.
 
 ## Why does the ProTrek server run slower than described in the paper?
 At present, our service operates on 4 rented servers that also manage other jobs. Consequently, our retrieval performance is constrained by hardware limitations—such as available memory, the number of CPU cores, and network latency. If the paper is accepted, we plan to secure dedicated university funding to acquire or lease more advanced servers.
