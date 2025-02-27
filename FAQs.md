@@ -2,11 +2,13 @@
 As an AI model, ProTrek has its limitations:
 - **De novo proteins**
 
-The training data for ProTrek is entirely derived from the UniProt database, which contains mostly natural proteins. Consequently, ProTrek may exhibit limitations when analyzing de novo designed proteins, particularly small artificial constructs lacking established topological features that diverge significantly from evolutionary patterns found in natural protein sequences.
+The training data for ProTrek comes entirely from the UniProt database, which contains mostly natural proteins. Therefore, ProTrek may show limitations in analyzing certain small de novo designed proteins.
 
 - **Mutation level prediction**
 
 While ProTrek effectively identifies core protein functional categories, it shows limitations when predicting quantitative properties determined by specific amino acid configurations. For example, though it correctly recognizes fluorescent proteins, it often fails to accurately predict their emission wavelengths.  This stems from the model's design focus on capturing global functional patterns rather than the  subtle sequence variations that govern fine biophysical parameters. This is similar to AlphaFold2/3,  which, despite their remarkable structural prediction capabilities, also encounter difficulties in predicting how subtle sequence alterations influence structural changes.
+
+For such predictions, we recommend researchers to use ColabProTrek to fine-tune on a specific mutation dataset.
 
 ## Why does the ProTrek server run slower than described in the paper?
 At present, our service operates on 4 rented servers that also manage other jobs. Consequently, our retrieval performance is constrained by hardware limitations—such as available memory, the number of CPU cores, and network latency. If the paper is accepted, we plan to secure dedicated university funding to acquire or lease more advanced servers.
