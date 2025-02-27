@@ -4,7 +4,7 @@ As an AI model, ProTrek has its limitations:
 
 The training data for ProTrek comes entirely from the UniProt database, which contains mostly natural proteins. Therefore, ProTrek may show limitations in analyzing certain de novo designed proteins.
 
-- **Mutation level prediction**
+- **Prediction of subtle sequence changes at the mutation level**
 
 While ProTrek effectively identifies core protein functional categories, it shows limitations when predicting quantitative properties determined by specific amino acid configurations. For example, though it correctly recognizes fluorescent proteins, it often fails to accurately predict their emission wavelengths.  This stems from the model's design focus on capturing global functional patterns rather than the  subtle sequence variations that govern fine biophysical parameters. This is similar to AlphaFold2/3,  which, despite their remarkable structural prediction capabilities, also encounter difficulties in predicting how subtle sequence alterations influence structural changes.
 
