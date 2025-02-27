@@ -1,4 +1,4 @@
-## What is the limitation of ProTrek?
+##Q: What is the limitation of ProTrek?
 As an AI model, ProTrek has its limitations:
 - **Predictions of de novo designed proteins**
 
@@ -12,9 +12,13 @@ For such predictions, we recommend researchers to use [ColabProTrek](https://col
 
 We genuinely appreciate any feedback regarding ProTrek's limitations or weaknesses. We will document them here to guide future improvements and inform researchers. Please contact us with your insights at [sujin@westlake.edu.cn](mailto:sujin@westlake.edu.cn) or [yuanfajie@westlake.edu.cn](mailto:yuanfajie@westlake.edu.cn).
 
-## Why does the ProTrek server run slower than described in the paper?
+##Q: Why does the ProTrek server run slower than described in the paper?
 At present, our service operates on 4 rented servers that also manage other jobs. Consequently, our retrieval performance is constrained by hardware limitations—such as available memory, the number of CPU cores, and network latency. We are trying to get some university funding to buy or lease more advanced servers.
 
 
-## Are protein sequences in the databases accurate?
+##Q: Are protein sequences in the databases accurate?
 All protein sequences are from [official databases](https://github.com/westlake-repl/ProTrek/wiki/Database-introduction), and the accuracy of proteins depends on the quality of these original databases. ProTrek is designed to efficiently search and retrieve proteins based on available data; however, we recommend further validation before experimental use.
+
+##Q: What do the different ProTrek matching scores mean and how should they be interpreted?
+
+The ProTrek matching score represents the proximity of two objects in the embedding space. The Protein-text score measures semantic relevance between a protein and its functional description, with scores >15 indicating high relevance and <10 suggesting low relevance. The Seq2seq score reflects the distance between two proteins based on structural and functional alignment - even proteins with dissimilar sequences or structures may score highly if they share similar functions. Also see [here]{https://github.com/westlake-repl/ProTrek/wiki/How-to-judge-whether-the-similarity-score-is-high-or-low%3F} if you are not sure whether the score is good.: 
