@@ -34,9 +34,9 @@ Yes, we plan to publicly release the embeddings of all databases upon acceptance
 
 ## Q6: Why is there a query limit of 10,000 entries, and will this restriction be lifted for larger analyses?
 
-A6: To balance server capacity, we have implemented a temporary restriction limiting queries to 10,000 entries. We plan to increase this threshold to 100,000 entries following paper acceptance, accompanied by a full release of all embedding weights. This will enable researchers to perform local large-scale searches directly on their workstations. To ensure fair access and prevent other users from having to wait longer, we have implemented this limit at this stage.
+To balance server capacity, we have implemented a temporary restriction limiting queries to 10,000 entries. We plan to increase this threshold to 100,000 entries following paper acceptance, accompanied by a full release of all embedding weights. This will enable researchers to perform local large-scale searches directly on their workstations. To ensure fair access and prevent other users from having to wait longer, we have implemented this limit at this stage.
 
-## Q6: Has ProTrek's result been validated by wet lab experiments?
+## Q7: Has ProTrek's result been validated by wet lab experiments?
 
 Yes,  ProTrek has been experimentally validated with uracil-DNA glycosylase (UDG) (see [here](https://x.com/duguyuan/status/1892419416924836164)) and another undisclosed protein (details will be provided in the final version).
 
