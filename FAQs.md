@@ -30,7 +30,7 @@ Also see [here](https://github.com/westlake-repl/ProTrek/wiki/How-to-judge-wheth
 
 ## Q5: Will you share the embeddings of all databases?
 
-Yes, we plan to publicly release the embeddings of all databases upon acceptance of the paper. Due to the substantial size of these embeddings (amounting to several terabytes), we only provide Uniref50 and Swiss-Prot at this stage.
+Yes, we promise to publicly release the embeddings of all databases upon acceptance of the paper. Due to the substantial size of these embeddings (amounting to several terabytes), we only provide Uniref50 and Swiss-Prot at this stage.
 
 ## Q6: Why is there a query limit of 10,000 entries, and will this restriction be lifted for larger analyses?
 
