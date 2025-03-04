@@ -32,7 +32,7 @@ Also see [here](https://github.com/westlake-repl/ProTrek/wiki/How-to-judge-wheth
 
 Yes, we plan to publicly release the embeddings of all databases upon acceptance of the paper. Due to the substantial size of these embeddings (amounting to several terabytes), we only provide Uniref50 and Swiss-Prot at this stage.
 
-## Q5: Has ProTrek's result been validated by wet lab experiments?
+## Q6: Has ProTrek's result been validated by wet lab experiments?
 
 Yes,  ProTrek has been experimentally validated with uracil-DNA glycosylase (UDG) (see [here](https://x.com/duguyuan/status/1892419416924836164)) and another undisclosed protein (details will be provided in the final version).
 
