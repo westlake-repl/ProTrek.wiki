@@ -28,15 +28,12 @@ The ProTrek matching score represents the proximity of two objects in the embedd
 However, these thresholds are not absolute and depend on the specific case. We recommend users to refer to the rankings of the results rather than the scores.
 Also see [here](https://github.com/westlake-repl/ProTrek/wiki/How-to-judge-whether-the-similarity-score-is-high-or-low%3F) - provides a way to see how a matching score ranks in the database to judge whether it is good or not.
 
-## Q5: Will you share the embeddings of all databases?
 
-Yes, we promise to publicly release the embeddings of all databases upon acceptance of the paper. Due to the substantial size of these embeddings (amounting to several terabytes), we only provide Uniref50 and Swiss-Prot at this stage.
-
-## Q6: Why is there a query limit of 10,000 entries, and will this restriction be lifted for larger analyses?
+## Q5: Why is there a query limit of 10,000 entries, and will this restriction be lifted for larger analyses?
 
 To balance server capacity, we have implemented a temporary restriction limiting queries to 10,000 entries. We plan to increase this threshold to 100,000 entries following paper acceptance, accompanied by a full release of all embedding weights. This will enable researchers to perform local large-scale searches directly on their workstations. To ensure fair access and prevent other users from having to wait longer, we have implemented this limit at this stage.
 
-## Q7: Has ProTrek's result been validated by wet lab experiments?
+## Q6: Has ProTrek's result been validated by wet lab experiments?
 
 Yes,  ProTrek has been experimentally validated with uracil-DNA glycosylase (UDG) (see [here](https://x.com/duguyuan/status/1892419416924836164)) and another undisclosed protein (details will be provided in the final version).
 
