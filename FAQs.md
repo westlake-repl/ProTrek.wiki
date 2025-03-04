@@ -28,6 +28,9 @@ The ProTrek matching score represents the proximity of two objects in the embedd
 However, these thresholds are not absolute and depend on the specific case. We recommend users to refer to the rankings of the results rather than the scores.
 Also see [here](https://github.com/westlake-repl/ProTrek/wiki/How-to-judge-whether-the-similarity-score-is-high-or-low%3F) - provides a way to see how a matching score ranks in the database to judge whether it is good or not.
 
+## Q5: Will you share the embeddings of all databases?
+
+Yes, we plan to publicly release the embeddings of all databases upon acceptance of the paper. Due to the substantial size of these embeddings (amounting to several terabytes), we only provide Uniref50 and Swiss-Prot at this stage.
 
 ## Q5: Has ProTrek's result been validated by wet lab experiments?
 
