@@ -6,4 +6,4 @@
 ## Then
 ![abb1b25a93555e08071b1848341fb48](https://github.com/user-attachments/assets/a208d2d2-0777-42be-9a9a-ac3fe6c1c8b6)
 
-## **There is more explanation of the similarity score, see Q4 in [FAQs](https://github.com/westlake-repl/ProTrek/wiki/FAQs).**
+## **For more explanation on similarity scores, see Q4 in [FAQs](https://github.com/westlake-repl/ProTrek/wiki/FAQs).**
