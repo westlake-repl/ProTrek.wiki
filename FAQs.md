@@ -29,7 +29,7 @@ However, these thresholds are not absolute and depend on the specific case. We r
 Also see [here](https://github.com/westlake-repl/ProTrek/wiki/How-to-judge-whether-the-similarity-score-is-high-or-low%3F) - provides a way to see how a matching score ranks in the database to judge whether it is good or not.
 
 
-## Q5: Why is there a query limit of 10,000 entries, and will this restriction be lifted for larger analyses?
+## Q5: Why are the results of a query limited to 10,000 entries, and will this limit be lifted for larger analyses?
 
 To balance server capacity, we have implemented a temporary restriction limiting queries to 10,000 entries. We plan to increase this threshold to 100,000 entries following paper acceptance, accompanied by a full release of all embedding weights. This will enable researchers to perform local large-scale searches directly on their workstations. To ensure fair access and prevent other users from having to wait longer, we have implemented this limit at this stage.
 
