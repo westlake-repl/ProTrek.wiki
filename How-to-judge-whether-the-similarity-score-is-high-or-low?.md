@@ -1,4 +1,4 @@
-## Q4: What do the different ProTrek matching scores mean and how should they be interpreted?
+## What do the different ProTrek matching scores signify, and how should they be interpreted?
 
 The ProTrek matching score represents the proximity of two objects in the embedding space. The protein-text score measures semantic relevance between a protein and its functional description, with scores >15 often indicating high relevance and <10 suggesting low relevance. The seq2seq score reflects the distance between two proteins based on structural and functional alignment - even proteins with dissimilar sequences or structures may score highly if they share highly similar functions. In our experience,  a seq2seq score > 40 often indicates strong relevance, while < 20 usually indicates low relevance. 
 
