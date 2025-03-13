@@ -37,7 +37,7 @@ Also see [here](https://github.com/westlake-repl/ProTrek/wiki/How-to-judge-wheth
 
 ## Q5: Why are the results of a query limited to 10,000 entries, and will this limit be lifted for larger analyses?
 
-To balance server capacity, we have implemented a temporary restriction limiting queries to 10,000 entries. We plan to increase this threshold to 100,000 entries following paper acceptance, accompanied by a full release of all embedding weights. This will enable researchers to perform local large-scale searches directly on their workstations. To ensure fair access and prevent other users from having to wait longer, we have implemented this limit at this stage.
+To balance server capacity, we have implemented a temporary restriction limiting queries to 10,000 entries. We plan to increase this threshold to 100,000 entries following paper acceptance, accompanied by a full release of all embedding weights. This will enable researchers to perform local large-scale and batch searches directly on their workstations. To ensure fair access and prevent other users from having to wait longer, we have implemented this limit at this stage.
 
 ## Q6: Has ProTrek's result been validated by wet lab experiments?
 
