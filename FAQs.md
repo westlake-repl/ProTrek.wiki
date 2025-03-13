@@ -15,7 +15,7 @@ For such predictions, we recommend researchers to use [ColabProTrek](https://col
 
 ProTrek's training datasets all come from AlphaFoldDB, which contains structures predicted by AlphaFold 2. Therefore, similar to AlphaFold2, ProTrek cannot directly handle protein complexes (but users can specify a particular chain of the complex for prediction). Although it can predict some potential interacting proteins or molecules based on textual memory, it cannot understand the underlying mechanism of protein or molecule interactions.
 
-For such prediction, you can still collect some training dataset like protein-protein interactions or protein-molecular classification and then train models using  [ColabProTrek](https://colab.research.google.com/github/westlake-repl/SaprotHub/blob/main/colab/ColabProTrek.ipynb) or [ColabSaprot](https://colab.research.google.com/github/westlake-repl/SaprotHub/blob/main/colab/SaprotHub_v2.ipynb#scrollTo=LHKi8xI-aU4E). . After training, you can utilize your trained model for prediction.
+For such prediction, you can still collect some training dataset like protein-protein interactions or protein-molecular classification (molecular as a classification label) and then train models using  [ColabProTrek](https://colab.research.google.com/github/westlake-repl/SaprotHub/blob/main/colab/ColabProTrek.ipynb) or [ColabSaprot](https://colab.research.google.com/github/westlake-repl/SaprotHub/blob/main/colab/SaprotHub_v2.ipynb#scrollTo=LHKi8xI-aU4E). . After training, you can utilize your trained model for prediction.
 
 
 ## Q2: Why does the online ProTrek server run slower than described in the paper?
