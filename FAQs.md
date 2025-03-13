@@ -13,9 +13,9 @@ For such predictions, we recommend researchers to use [ColabProTrek](https://col
 
 - **Predictions of protein-protein or protein-molecular interaction**
 
-ProTrek's training datasets all come from AlphaFoldDB, which contains structures predicted by AlphaFold 2. Therefore, similar to AlphaFold2, ProTrek cannot directly handle protein complexes. But users can specify a particular chain of the complex for prediction. Also note that ProTrek can sometimes accurately predict some potential interacting proteins or molecular information based on either its textual memory or high-dimensional similarity.
+ProTrek's training datasets all come from AlphaFoldDB, which contains structures predicted by AlphaFold 2. Therefore, similar to AlphaFold2, ProTrek cannot directly handle protein complexes. But users can specify a particular chain of the complex for prediction. Also note that ProTrek can sometimes accurately predict some potential interacting proteins or molecular information based on either its textual memory or high-dimensional embedding similarity.
 
-For such prediction, you can still collect some training dataset like protein-protein interactions or protein-molecular classification (molecular as a classification label) and then train models using  [ColabProTrek](https://colab.research.google.com/github/westlake-repl/SaprotHub/blob/main/colab/ColabProTrek.ipynb) or [ColabSaprot](https://colab.research.google.com/github/westlake-repl/SaprotHub/blob/main/colab/SaprotHub_v2.ipynb#scrollTo=LHKi8xI-aU4E). . After training, you can utilize your trained model for prediction.
+For such prediction, you can still collect some training dataset like protein-protein interactions or protein-molecular classification (molecular as a classification label) and then train models using  [ColabProTrek](https://colab.research.google.com/github/westlake-repl/SaprotHub/blob/main/colab/ColabProTrek.ipynb) or [ColabSaprot](https://colab.research.google.com/github/westlake-repl/SaprotHub/blob/main/colab/SaprotHub_v2.ipynb#scrollTo=LHKi8xI-aU4E). After training, you can utilize your trained model for prediction.
 
 
 ## Q2: Why does the online ProTrek server run slower than described in the paper?
