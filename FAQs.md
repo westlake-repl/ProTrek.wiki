@@ -11,6 +11,11 @@ While ProTrek can identifie core protein functional categories, it shows limitat
 
 For such predictions, we recommend researchers to use [ColabProTrek](https://colab.research.google.com/github/westlake-repl/SaprotHub/blob/main/colab/ColabProTrek.ipynb) to fine-tune on a specific mutation dataset.
 
+- **Predictions of protein-protein or protein-molecular interaction**
+
+ProTrek's training datasets all come from AlphaFoldDB, which contains structures predicted by AlphaFold 2. Therefore, like AlphaFold2, ProTrek cannot directly handle protein complexes (but users can specify a chain of the complex for prediction). Although it can predict some potential interacting proteins or molecules based on textual memory, it cannot understand the underlying mechanism of protein or molecule interactions.
+
+
 
 ## Q2: Why does the online ProTrek server run slower than described in the paper?
 
