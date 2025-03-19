@@ -25,7 +25,7 @@ At present, our service operates on 4 rented servers that also manage many other
 
 ## Q3: Are protein sequences in the databases accurate?
 
-All protein sequences are from [official databases](https://github.com/westlake-repl/ProTrek/wiki/Database-introduction), and the accuracy of proteins depends on the quality of these original databases. ProTrek is designed to efficiently search and retrieve proteins based on available data; however, we recommend further validation before experimental use.
+All protein sequences are from [official databases](https://github.com/westlake-repl/ProTrek/wiki/Database-introduction), and the accuracy of proteins depends on the quality of these original databases. ProTrek is designed to efficiently search and retrieve proteins based on available data. It could happen that proteins searched from these databases fail to express successfully due to various factors， such as errors in metagenomic sequencing or assembly, unsuitable expression conditions (e.g., incorrect expression temperature), or inappropriate inducer concentrations, among others. Therefore, we recommend further validation before experimental use.
 
 ## Q4: What do the different ProTrek matching scores mean and how should they be interpreted?
 
