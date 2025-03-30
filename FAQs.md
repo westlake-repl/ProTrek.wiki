@@ -41,7 +41,7 @@ To balance server capacity, we have implemented a temporary restriction limiting
 
 ## Q6: Has ProTrek's result been validated by wet lab experiments?
 
-Yes,  ProTrek has been experimentally validated with uracil-DNA glycosylase (UDG) (see [here](https://x.com/duguyuan/status/1892419416924836164)) and another undisclosed protein (details will be provided in the final version).
+Yes,  ProTrek has been experimentally validated with two different enzymes (full details will be provided in the final version) by seq2seq and text2seq search.
 
 As an AI tool, ProTrek has made some important progress, though limitations remain. We hope it can help biologists generate valuable scientific hypotheses and accelerate research progress.
 
