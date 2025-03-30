@@ -41,7 +41,7 @@ To balance server capacity, we have implemented a temporary restriction limiting
 
 ## Q6: Has ProTrek's result been validated by wet lab experiments?
 
-Yes,  ProTrek has been experimentally validated with two different enzymes (full details will be provided in the final version) by seq2seq and text2seq search.
+Yes,  ProTrek has been experimentally validated for two different enzymes using seq2seq and text2seq searches (full details will be available in the final version). For one enzyme, the top 9 ranked sequences from the OMG database (200 million proteins) all showed the expected activity, and the top 1 ranked sequence had the highest activity compared to the currently reported enzyme.
 
 As an AI tool, ProTrek has made some important progress, though limitations remain. We hope it can help biologists generate valuable scientific hypotheses and accelerate research progress.
 
