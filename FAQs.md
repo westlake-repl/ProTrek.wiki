@@ -20,7 +20,8 @@ For more accurate predictions, you can collect some training dataset like protei
 
 ## Q2: Why does the online ProTrek server run slower than described in the paper?
 
-At present, our service operates on 4 rented servers that also manage many other jobs. Retrieval performance is severely limited by hardware limitations - such as available memory, number of CPU cores, and network latency. We are trying to get some funding to buy or lease more advanced servers.
+At present, our service operates on 4 rented servers that also manage many other jobs. Retrieval performance is severely limited by hardware limitations - such as available memory, number of CPU cores, and network latency. 
+We are trying to get some funding to buy or lease more advanced servers.
 
 
 ## Q3: Are protein sequences in the databases accurate?
