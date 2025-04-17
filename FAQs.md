@@ -3,7 +3,7 @@
 As an AI model, ProTrek has its limitations:
 - **Predictions of de novo designed proteins**
 
-The training data for ProTrek comes entirely from the UniProt database, which contains mostly natural proteins. Therefore, ProTrek may show limitations in analyzing certain (especially small) de novo designed proteins. Many de novo designed proteins only have a single domain. However, predicting the functions of single-domain proteins is sometimes very challenging due to their limited context compared to multi-domain proteins. Their functions are often ambiguous, susceptible to subtle structural nuances, and compounded by a scarcity of supporting experimental and evolutionary data.
+The training data for ProTrek comes entirely from the UniProt database, which contains mostly natural proteins. Therefore, ProTrek may show limitations in analyzing certain (especially small) de novo designed proteins. Many de novo designed proteins only have a single domain. However, predicting the functions of single-domain proteins is sometimes very challenging due to their limited context compared to a complete protein. Their functions are often ambiguous, susceptible to subtle structural nuances, and compounded by a scarcity of supporting experimental and evolutionary data.
 
 - **Predictions of subtle sequence changes at the mutation level**
 
