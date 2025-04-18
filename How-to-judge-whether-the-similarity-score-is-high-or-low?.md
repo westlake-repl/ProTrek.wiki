@@ -4,7 +4,7 @@ The ProTrek matching score represents the proximity of two objects in the embedd
 
 To understand the range and implications of the different scoring types, compare random pairs (used to determine the lower threshold) to true pairs (used to determine the upper threshold). For example, when performing a structure-to-sequence search, you can use known true matches to estimate the highest possible score and use mismatched pairs to understand the minimum baseline score. This can be done using the "Compute similarity score between two modalities" option at the bottom of the interface.
 
-However, these thresholds are not absolute and depend on the specific scenarios. We also recommend users to refer to the rankings of the results rather than only the scores.
+However, these thresholds are not absolute and may depend on the specific scenarios. We also recommend users to refer to the rankings of the results rather than only the scores.
 
 We provide a way to see how a matching score ranks in the database to judge whether it is good or not.
 
