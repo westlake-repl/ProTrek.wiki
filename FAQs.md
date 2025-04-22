@@ -15,7 +15,7 @@ These functional changes induced by mutations often vary significantly across di
 
 - **Predictions of miniproteins (e.g.<150 amino acids)**
 
-We find that ProTrek may fail to predict functions for some (not all) understudied miniproteins. There are several reasons: 1) Data scarcity - miniproteins are underrepresented in training datasets, limiting model learning; 2) Structural complexity - despite short sequences, miniproteins adopt very diverse and flexible 3D structures that may lack typical domain patterns; 3) Functional specificity - miniproteins often have highly specialized functions determined by few critical residues rather than overall sequence patterns. The reasons for this failure are somewhat similar to those for small de novo protein design.
+We find that ProTrek may fail to predict functions for some  understudied (not all) miniproteins. There are several reasons: 1) Data scarcity - miniproteins are underrepresented in training datasets, limiting model learning; 2) Structural complexity - despite short sequences, miniproteins adopt very diverse and flexible 3D structures that may lack typical domain patterns; 3) Functional specificity - miniproteins often have highly specialized functions determined by few critical residues rather than overall sequence patterns. The reasons for this failure are somewhat similar to those for small de novo protein design.
 
 - **Predictions of protein-protein or protein-molecular interaction**
 
