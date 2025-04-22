@@ -7,14 +7,15 @@ The training data for ProTrek comes entirely from the UniProt database, which co
 
 - **Predictions of subtle sequence changes at the mutation level**
 
-While ProTrek can identifie core protein functional categories, it shows limitations when predicting quantitative properties determined by specific amino acid configurations. For example, though it correctly recognizes fluorescent proteins, it often fails to accurately predict their emission wavelengths.  This is because the model lacks sufficient training data to capture the subtle sequence changes that control the fine biophysical parameters of specific mutant proteins. This is similar to AlphaFold2/3, which, despite their excellent structural prediction capabilities, also have difficulty predicting how subtle sequence changes affect structural changes.
+while ProTrek can identify core protein functional categories, it struggles with predicting quantitative properties (measurable characteristics like emission wavelength, binding affinity, or catalytic efficiency) that are determined by subtle sequence changes at the mutation level. For example, it can recognize fluorescent proteins but often fails to accurately predict their specific emission wavelengths. This limitation occurs because the model lacks sufficient training data to capture how fine changes in amino acid configurations affect specific biophysical parameters. 
 
-For such predictions, we recommend researchers to use [ColabProTrek](https://colab.research.google.com/github/westlake-repl/SaprotHub/blob/main/colab/ColabProTrek.ipynb) to fine-tune on a specific mutation dataset.
+For such specialized predictions, researchers are recommended to use [ColabProTrek](https://colab.research.google.com/github/westlake-repl/SaprotHub/blob/main/colab/ColabProTrek.ipynb) to fine-tune the model on specific mutation datasets..
+
 
 
 - **Predictions of miniproteins (e.g.<150 amino acids)**
 
-We find that ProTrek may fail to predict functions for some understudied miniproteins. There are several reasons: 1) Data scarcity - miniproteins are underrepresented in training datasets, limiting model learning; 2) Structural complexity - despite short sequences, miniproteins adopt very diverse and flexible 3D structures that may lack typical domain patterns; 3) Functional specificity - miniproteins often have highly specialized functions determined by few critical residues rather than overall sequence patterns. The reasons for this failure are somewhat similar to those for small de novo protein design.
+We find that ProTrek may fail to predict functions for some (not all) understudied miniproteins. There are several reasons: 1) Data scarcity - miniproteins are underrepresented in training datasets, limiting model learning; 2) Structural complexity - despite short sequences, miniproteins adopt very diverse and flexible 3D structures that may lack typical domain patterns; 3) Functional specificity - miniproteins often have highly specialized functions determined by few critical residues rather than overall sequence patterns. The reasons for this failure are somewhat similar to those for small de novo protein design.
 
 - **Predictions of protein-protein or protein-molecular interaction**
 
