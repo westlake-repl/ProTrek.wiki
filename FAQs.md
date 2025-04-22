@@ -11,6 +11,11 @@ While ProTrek can identifie core protein functional categories, it shows limitat
 
 For such predictions, we recommend researchers to use [ColabProTrek](https://colab.research.google.com/github/westlake-repl/SaprotHub/blob/main/colab/ColabProTrek.ipynb) to fine-tune on a specific mutation dataset.
 
+
+- **Predictions of miniproteins (e.g.<150 amino acids)**
+
+We find that ProTrek may fail to predict functions for some understudied miniproteins. There are several reasons: 1) Data scarcity - miniproteins are underrepresented in training datasets, limiting model learning; 2) Structural complexity - despite short sequences, miniproteins adopt very diverse and flexible 3D structures that may lack typical domain patterns; 3) Functional specificity - miniproteins often have highly specialized functions determined by few critical residues rather than overall sequence patterns. The reasons for this failure are somewhat similar to those for small de novo protein design.
+
 - **Predictions of protein-protein or protein-molecular interaction**
 
 ProTrek's training datasets all come from AlphaFoldDB, which contains structures predicted by AlphaFold 2. Therefore, similar to AlphaFold2, ProTrek cannot directly handle protein complexes. But users can specify a particular chain of the complex for prediction. We notice that ProTrek can predict some potential interacting proteins or molecular information, even though it has not been explicitly trained in this manner. For example, I randomly try a text query "Interacting proteins of tumor suppressor protein p53", and it returns Q8BK35 and Q1LZ89.
