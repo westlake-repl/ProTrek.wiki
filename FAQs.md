@@ -13,7 +13,7 @@ These functional changes induced by mutations often vary significantly across di
 
 
 
-- **Predictions of mini- or small proteins (e.g.<150 aa)**
+- **Predictions of mini- or small proteins (e.g.<100 aa)**
 
 We found that ProTrek may fail to predict the functions of some (not all) understudied miniproteins. There are several reasons for this. First, miniproteins are underrepresented, with only a small fraction carrying experimentally validated GO terms, resulting in limited high-quality training data. Their structural diversity and flexibility mean that they may lack identifiable domains or motifs, and their functions may depend on only a few key residues or post-translational modifications—making global sequence patterns unreliable. The lack of detectable homologs further strips away evolutionary context, while noisy or generic annotations (e.g., “protein binding”) introduce label uncertainty. Finally, many miniproteins rely on specific partners—membrane receptors, molecular chaperones, or metal ions—for correct folding or function, and single-sequence predictors like ProTrek are often unable to model these relationships.
 
