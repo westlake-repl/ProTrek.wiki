@@ -13,9 +13,11 @@ These functional changes induced by mutations often vary significantly across di
 
 
 
-- **Predictions of mini- or small proteins (e.g.<100 aa)**
+- **Predictions of mini- or small proteins (e.g.<100 aa) or incomplete proteins fragments**
 
-We found that ProTrek may fail to predict the functions of some (not all) understudied miniproteins. There are several reasons for this. First, miniproteins are relatively underrepresented in the protein databases, with only a small fraction carrying experimentally validated GO terms, resulting in limited high-quality training data. Their structural diversity and flexibility mean that some of then may lack identifiable domains or motifs, and their functions may be very sensitive to a few key residues—making global sequence patterns unreliable. The lack of detectable homologs further strips away evolutionary context. Finally, many miniproteins rely on specific partners—membrane receptors, molecular chaperones, or metal ions—for correct folding or function, and single-sequence predictors like ProTrek are often unable to model these interaction relationships.
+We found that ProTrek may fail to accurately predict the functions for certain (not all) understudied miniproteins. There are several reasons for this. First, miniproteins are relatively underrepresented in the protein databases, with only a small fraction carrying experimentally validated GO terms, resulting in limited high-quality training data. The exceptional structural diversity and conformational flexibility characteristic of these proteins means that some of them may lack clearly identifiable domains or conserved motifs. Additionally, their functions often depend critically on a small number of key residues—rendering global sequence pattern recognition less reliable. Furthermore, many miniproteins rely on specific partners—membrane receptors, molecular chaperones, or metal ions—for correct folding or function, and single-sequence predictors like ProTrek are often unable to model these interaction relationships.
+
+Similarly, if your input consists only of a protein fragment that depends on other regions or molecular partners to execute its biological functions, ProTrek may assign a lower confidence score to its predictions. 
 
 - **Predictions of protein-protein or protein-molecular interaction**
 
