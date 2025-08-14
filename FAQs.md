@@ -23,7 +23,7 @@ Similarly, if your input consists only of a protein fragment that depends on oth
 
 ProTrek's training datasets all come from AlphaFoldDB, which contains structures predicted by AlphaFold 2. Therefore, similar to AlphaFold2, ProTrek cannot directly handle protein complexes. But users can specify a particular chain of the complex for prediction. We notice that ProTrek can predict some potential interacting proteins or molecular information, even though it has not been explicitly trained in this manner. For example, I randomly try a text query "Interacting proteins of tumor suppressor protein p53", and it returns Q8BK35 and Q1LZ89.
 
-For more accurate predictions, you can collect some training dataset like protein-protein interactions or protein-molecular classification (molecular as a classification label) and then train models using  [ColabProTrek](https://colab.research.google.com/github/westlake-repl/SaprotHub/blob/main/colab/ColabProTrek.ipynb). After training, you can utilize your trained model for prediction.
+For more accurate predictions, you can collect some training dataset like protein-protein interactions or protein-molecular classification (molecular as a classification label) and then train models using  [ColabProTrek](https://colab.research.google.com/github/westlake-repl/SaprotHub/blob/main/colab/ColabSeprot.ipynb?hl=en). After training, you can utilize your trained model for prediction.
 
 
 ## Q2: Why does the online ProTrek server run slower than described in the paper?
