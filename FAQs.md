@@ -49,9 +49,13 @@ Also see [here](https://github.com/westlake-repl/ProTrek/wiki/How-to-judge-wheth
 
 To balance server capacity, we have implemented a temporary restriction limiting queries to 10,000 entries. We plan to increase this threshold to 100,000 entries following paper acceptance, accompanied by a full release of all embedding weights. This will enable researchers to perform local large-scale and batch searches directly on their workstations. To ensure fair access and prevent other users from having to wait longer, we have implemented this limit at this stage.
 
-## Q6: Has ProTrek's result been validated by wet lab experiments?
+## Q6: Can I download all embeddings for the databases supported by ProTrek?
 
-Yes,  ProTrek has been experimentally validated for two different enzymes using seq2seq and text2seq searches (full details will be available in the final version). For one enzyme, the top 9 ranked sequences from the OMG database (200 million proteins) all showed the expected activity, and the top 1 ranked sequence had the highest activity compared to the currently reported enzyme.
+Yes, we publish embeddings of all databases; download them from [here](https://protrek.westlake.edu.cn/). The Swiss-Prot database is on the HuggingFace papge [here](https://huggingface.co/datasets/westlake-repl/faiss_index).
+
+## Q7: Has ProTrek's result been validated by wet lab experiments?
+
+Yes,  ProTrek has been experimentally validated for two different enzymes using seq2seq and text2seq searches. For one enzyme, the top 9 ranked sequences from the OMG database (200 million proteins) all showed the expected activity, and the top 1 ranked sequence had the highest activity compared to the currently reported enzyme.
 
 As an AI tool, ProTrek has made some important progress, though limitations remain. We hope it can help biologists generate valuable scientific hypotheses and accelerate research progress.
 
