@@ -51,7 +51,7 @@ To balance server capacity, we have implemented a temporary restriction limiting
 
 ## Q6: Can I download all embeddings for the databases supported by ProTrek?
 
-Yes, we publish embeddings of all databases; download them from [here](https://protrek.westlake.edu.cn/). The Swiss-Prot database is on the HuggingFace papge [here](https://huggingface.co/datasets/westlake-repl/faiss_index).
+Yes, we publish embeddings of these databases; download them from [here](https://protrek.westlake.edu.cn/). The Swiss-Prot database is on the HuggingFace papge [here](https://huggingface.co/datasets/westlake-repl/faiss_index).
 
 ## Q7: Has ProTrek's result been validated by wet lab experiments?
 
