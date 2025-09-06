@@ -1,4 +1,4 @@
-we publish embeddings of these databases; download them from [here](https://protrek.westlake.edu.cn/). The Swiss-Prot database is on the HuggingFace page [here](https://huggingface.co/datasets/westlake-repl/faiss_index).
+Note：we have published embeddings of all these databases; download them from [here](https://protrek.westlake.edu.cn/). The Swiss-Prot database is on the HuggingFace page [here](https://huggingface.co/datasets/westlake-repl/faiss_index).
 | **Database**    | **Introduction**                                             | Number of proteins                                           | **Reference link**                                      |
 | --------------- | ------------------------------------------------------------ | ------------------------------------------------------------ | ------------------------------------------------------- |
 | Swiss-Prot      | Human-reviewed protein sequence database                     | 500K                                                         | https://www.uniprot.org/uniprotkb?query=reviewed:true   |
