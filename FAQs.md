@@ -49,18 +49,18 @@ Also see [here](https://github.com/westlake-repl/ProTrek/wiki/How-to-judge-wheth
 
 To balance server capacity, we have implemented a temporary restriction limiting queries to 10,000 entries. We plan to increase this threshold to 100,000 entries following paper acceptance, accompanied by a full release of all embedding weights. This will enable researchers to perform local large-scale and batch searches directly on their workstations. To ensure fair access and prevent other users from having to wait longer, we have implemented this limit at this stage.
 
-## Q6: Can I download all embeddings for the databases supported by ProTrek?
-
-Yes, we publish embeddings of these databases; download them from [here](https://protrek.westlake.edu.cn/). The Swiss-Prot database is on the HuggingFace page [here](https://huggingface.co/datasets/westlake-repl/faiss_index).
-
 ## Q6: I have my own database, can I add it to ProTrek?
 
 Yes, you can. Please refer to the tutorial in our  [official github repository](https://github.com/westlake-repl/ProTrek/tree/main?tab=readme-ov-file#add-custom-database): "Add custom database".  Before this, you need first deploy ProTrek on your own server (for example, a university or lab server). You can follow the detailed deployment instructions provided in our [official GitHub](https://github.com/westlake-repl/ProTrek/tree/main?tab=readme-ov-file#deploy-your-server-locally): "Deploy your server locally".  
 
 If your team is a wet lab group, we strongly recommend asking your IT department or a computer science student to handle the deployment—it’s straightforward and only needs to be done once.
 
+## Q7: Can I download all embeddings for the databases supported by ProTrek?
 
-## Q7: Has ProTrek's result been validated by wet lab experiments?
+Yes, we publish embeddings of these databases; download them from [here](https://protrek.westlake.edu.cn/). The Swiss-Prot database is on the HuggingFace page [here](https://huggingface.co/datasets/westlake-repl/faiss_index).
+
+
+## Q8: Has ProTrek's result been validated by wet lab experiments?
 
 Yes,  ProTrek has been experimentally validated for two different enzymes using seq2seq and text2seq searches. For one enzyme, the top 9 ranked sequences from the OMG database (200 million proteins) all showed the expected activity, and the top 1 ranked sequence had the highest activity compared to the currently reported enzyme.
 
