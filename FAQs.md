@@ -55,7 +55,7 @@ Yes, we publish embeddings of these databases; download them from [here](https:/
 
 ## Q6: I have my own database, can I add it to ProTrek?
 
-Yes, you can, please find the tutorial on the [official github](https://github.com/westlake-repl/ProTrek/tree/main?tab=readme-ov-file#add-custom-database) "Add custom database". 
+Yes, you can. Please refer to the tutorial in our  [official github repository](https://github.com/westlake-repl/ProTrek/tree/main?tab=readme-ov-file#add-custom-database): "Add custom database".  Before this, you need first deploy ProTrek on your own server (for example, a university or lab server). You can follow the detailed deployment instructions provided in our [official GitHub](https://github.com/westlake-repl/ProTrek/tree/main?tab=readme-ov-file#deploy-your-server-locally): "Deploy your server locally". 
 
 
 ## Q7: Has ProTrek's result been validated by wet lab experiments?
