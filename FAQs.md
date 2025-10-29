@@ -53,6 +53,11 @@ To balance server capacity, we have implemented a temporary restriction limiting
 
 Yes, we publish embeddings of these databases; download them from [here](https://protrek.westlake.edu.cn/). The Swiss-Prot database is on the HuggingFace page [here](https://huggingface.co/datasets/westlake-repl/faiss_index).
 
+## Q6: I have my own database, can I add it to ProTrek?
+
+Yes, you can, please find the tutorial on the [official github](https://github.com/westlake-repl/ProTrek/tree/main?tab=readme-ov-file#add-custom-database) "Add custom database". 
+
+
 ## Q7: Has ProTrek's result been validated by wet lab experiments?
 
 Yes,  ProTrek has been experimentally validated for two different enzymes using seq2seq and text2seq searches. For one enzyme, the top 9 ranked sequences from the OMG database (200 million proteins) all showed the expected activity, and the top 1 ranked sequence had the highest activity compared to the currently reported enzyme.
